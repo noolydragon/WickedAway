@@ -3,7 +3,22 @@ guid: f5f14dd326f5f514abd12536eef21e82
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Black
+    second: {fileID: 2100000, guid: 7db5491fae9a3904cbacd21c8d3e0a38, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Main
+    second: {fileID: 2100000, guid: c261904e690216643aa75ac5bd02becc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Silver
+    second: {fileID: 2100000, guid: f0ca47f42318aa147ac780691774b639, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

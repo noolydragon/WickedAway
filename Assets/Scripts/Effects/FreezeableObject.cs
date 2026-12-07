@@ -16,7 +16,6 @@ public enum ObjectColor
 public class FreezeableObject : MonoBehaviour
 {
     public Rigidbody rb;
-
     [Header("Save Settings")]
     public string objectID;
     [Header("Color Settings")]
