@@ -26,7 +26,7 @@ Material:
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
   m_InvalidKeywords: []
-  m_LightmapFlags: 4
+  m_LightmapFlags: 0
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: 3000
@@ -111,18 +111,18 @@ Material:
     - _Cutoff: 0.5
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
-    - _Distance: 10
+    - _Distance: 8
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
-    - _FoamAmount: 3
-    - _FoamCuttoff: 3.79
-    - _FoamScale: 20
+    - _FoamAmount: 1.91
+    - _FoamCuttoff: 2.41
+    - _FoamScale: 15
     - _FoamSpeed: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _HightFrequency: 3.57
+    - _HightFrequency: 6.7
     - _Metallic: 0
     - _NormalStrength: 1
     - _OcclusionStrength: 1
@@ -131,7 +131,7 @@ Material:
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _RefractionSpeed: 0.075
-    - _RefractionStrength: 0.05
+    - _RefractionStrength: 0.5
     - _RippleRadius: 2
     - _RippleSpeed: 5
     - _RippleStrength: 0.5
@@ -141,20 +141,20 @@ Material:
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
     - _Surface: 0
-    - _WaveAmplitude: 0.05
-    - _WaveSpeed: 6
+    - _WaveAmplitude: 0.04
+    - _WaveSpeed: 3
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _DeepColor: {r: 0.13967001, g: 0.22900313, b: 0.41509426, a: 0.65882355}
+    - _DeepColor: {r: 0.13966992, g: 0.22900304, b: 0.41509417, a: 0.27450982}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
-    - _RefractionScale: {r: 3, g: 10, b: 0, a: 0}
+    - _RefractionScale: {r: 5, g: 20, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-    - _SurfaceColor: {r: 0.44339606, g: 1, b: 0.94055, a: 0.64705884}
+    - _SurfaceColor: {r: 0.44339597, g: 1, b: 0.94055, a: 0.47058824}
     - _UV: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
